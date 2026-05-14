@@ -4,7 +4,7 @@ Completed coursework from the **[Retrieval Augmented Generation (RAG)](https://w
 
 > Build production-ready RAG applications — from architecture and retrieval techniques to vector databases, evaluation, and deployment.
 
----
+----
 
 ## Course Overview
 
