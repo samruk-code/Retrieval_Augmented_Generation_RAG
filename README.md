@@ -19,7 +19,7 @@ Completed coursework from the **[Retrieval Augmented Generation (RAG)](https://w
 
 ## Graded Labs
 
-### 🗞️ Week 1 — Introduction to RAG Systems
+###  Week 1 — Introduction to RAG Systems
 
 `W1/Graded Lab 1/C1M1_Assignment.ipynb`
 
@@ -40,7 +40,7 @@ flowchart LR
 
 ---
 
-### 🔍 Week 2 — Implementing Retriever Functions
+###  Week 2 — Implementing Retriever Functions
 
 `W2/Graded Lab 2/C1M2_Assignment.ipynb`
 
@@ -64,7 +64,7 @@ flowchart LR
 
 ---
 
-### 🗄️ Week 3 — RAG with a Vector Database
+###  Week 3 — RAG with a Vector Database
 
 `W3/Graded Lab/C1M3_Assignment.ipynb`
 
@@ -92,7 +92,7 @@ flowchart LR
 
 ---
 
-### 👗 Week 4 — Developing a RAG-Based Chatbot
+###  Week 4 — Developing a RAG-Based Chatbot
 
 `W4/Graded Lab/C1M4_Assignment.ipynb`
 
@@ -117,7 +117,7 @@ flowchart TD
 
 ---
 
-### 📈 Week 5 — Improving a RAG System (Production & Observability)
+###  Week 5 — Improving a RAG System (Production & Observability)
 
 `W5/GradedLab/C1M5_Assignment.ipynb`
 
