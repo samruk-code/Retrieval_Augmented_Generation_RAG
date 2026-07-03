@@ -14,15 +14,6 @@ Completed coursework from the **[Retrieval Augmented Generation (RAG)](https://w
 | Level | Intermediate |
 | Instructor | Zain Hasan |
 | Format | 5 modules · graded + ungraded labs |
-| Models | `Llama-3.2-3B-Instruct-Turbo` · `Llama-3.1-8B-Instruct-Turbo` (via Together.ai) |
-
-## Repository Structure
-
-```
-W1/ … W5/          One folder per module
-├── Lab*/          Ungraded practice labs
-└── Graded Lab/    Graded programming assignment (notebook + unit tests + app code)
-```
 
 ---
 
